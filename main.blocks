@@ -1,0 +1,18 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="4giV7UfkJv:_Otq+H,uR">mySprite</variable><variable type="KIND_SpriteKind" id="H/4fjR-N$vJYoZ2p+Yxo">Player</variable><variable type="KIND_SpriteKind" id="rRbIJfu;/~93BDqzNo1p">Projectile</variable><variable type="KIND_SpriteKind" id="aF!ce?eg21d$t:4ts]]v">Food</variable><variable type="KIND_SpriteKind" id="6?59.XA(Th8d5taL7%q2">Enemy</variable><variable type="KIND_SpriteKind" id="pM0wB-*`4KEVr-`:bqNp">gui</variable></variables><block type="pxt-on-start" id="]O=_.D?]!N=BC.m6S$z=" x="0" y="0"><statement name="HANDLER"><block type="set_current_tilemap" id="tW;P*#)!-}%ndj0_f6@S"><value name="tilemap"><shadow type="tiles_tilemap_editor" id="/3,sve7gV*zHVri1gL5U"><field name="tilemap">tilemap`level1`</field><data>{"commentRefs":[],"fieldData":{"tilemap":"level1"}}</data></shadow></value><next><block type="variables_set" id="|p/SlKBY[K2ExGn@3sjW"><field name="VAR" id="4giV7UfkJv:_Otq+H,uR">mySprite</field><value name="VALUE"><shadow type="math_number" id="P%~pOzq9)xV5s`0A{)0s"><field name="NUM">0</field></shadow><block type="spritescreate" id="S:;3tdPNACfhAwZWWG[$"><value name="img"><shadow type="screen_image_picker" id="X@~v_QRR7?cffew5vkG$"><field name="img">img`
+e e e e e e e e e e e e e e e e 
+e f f d d d d d d d d d d d b e 
+e f d f d f f f f d d d d b d e 
+e f f d d d d d d d e d b d d e 
+e f d f d f f f f d d e d d d e 
+e f f d d d d d d d e d e d d e 
+e d d d d d d d d d d d d d d e 
+e d f d d f f f f d 9 8 d d d e 
+e f d f d d d d d d d 9 8 d d e 
+e f f f d f f f f d d a a d d e 
+e f d f d d d d d d a 8 d d d e 
+e e e e e e e e e e e e e e e e 
+. . . . . . e e e . . . . . . . 
+. . . . . . e e e . . . . . . . 
+. . . . . . e e e . . . . . . . 
+. . . . . . e e e . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="{w^BkyoKFo]21[VvXXwD"><field name="MEMBER">gui</field></shadow></value></block></value><next><block type="spritesetsetstayinscreen" id="+DDUK#fW~R]s]FHqX!x`"><value name="sprite"><block type="variables_get" id="LtYQ8/J7;yQiCbl6{hsx"><field name="VAR" id="4giV7UfkJv:_Otq+H,uR">mySprite</field></block></value><value name="on"><shadow type="toggleOnOff" id="d:d}JO@@E;Vg+sG#vSWP"><field name="on">true</field></shadow></value><next><block type="sprite_set_scale" id="U5nr-:V+P}K|txVi_|X1"><field name="anchor">ScaleAnchor.TopRight</field><value name="sprite"><block type="variables_get" id="}8T?`ih(A$ix3NGpkGHf"><field name="VAR" id="4giV7UfkJv:_Otq+H,uR">mySprite</field></block></value><value name="value"><shadow type="math_number" id=")m,PHoTHf6LLoQfZ[(D;"><field name="NUM">1</field></shadow></value></block></next></block></next></block></next></block></statement></block></xml>
